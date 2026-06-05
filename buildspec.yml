@@ -1,0 +1,17 @@
+version: 0.2
+
+phases:
+  pre_build:
+    commands:
+      - echo "Running Tests"
+      - chmod +x tests/test_html.sh
+      - ./tests/test_html.sh
+
+  build:
+    commands:
+      - echo "Build Successful"
+
+artifacts:
+  files:
+    - '**/*'
+    
